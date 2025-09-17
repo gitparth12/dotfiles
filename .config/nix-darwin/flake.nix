@@ -130,6 +130,7 @@
             "rider"
             "blender"
             "zotero"
+            "rhino-app"
           ];
           # afaik, dozer deprecated through homebrew, manual install necessary
 
