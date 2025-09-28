@@ -49,7 +49,7 @@ if [ -x "$(command -v eza)" ]; then
     alias la="eza --long --all --group"
 fi
 alias rebuild="sudo mv /etc/zshrc /etc/zshrc.before-nix-darwin && sudo mv /etc/zprofile /etc/zprofile.before-nix-darwin && sudo darwin-rebuild switch --flake ~/dotfiles/.config/nix-darwin#pro"
-alias ls="eza --color=always --long --git --no-filesize --icons=always --no-time --no-user --no-permissions"
+alias ls="eza --color=always --long --git --icons=always --no-time --no-user --no-permissions"
 alias cat="bat"
 alias tmx="tmux-sessionizer"
 alias gcam="git add . && git commit -m "
