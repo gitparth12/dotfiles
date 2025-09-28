@@ -27,6 +27,8 @@ matches:
     replace: "parth.bhargava@sydney.edu.au"
   - trigger: ":emuts "
     replace: "parth.bhargava@uts.edu.au"
+  - trigger: ":emeasy "
+    replace: "connectwitheasy@gmail.com"
 
   # URLs
   - trigger: ":portfolio "
