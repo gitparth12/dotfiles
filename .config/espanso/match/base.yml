@@ -8,10 +8,6 @@
 # Matches are substitution rules: when you type the "trigger" string
 # it gets replaced by the "replace" string.
 matches:
-  # Simple text replacement
-  - trigger: ":espanso"
-    replace: "Hi there!"
-
   # Emails
   - trigger: ":em0 "
     replace: "parthbhargava0@gmail.com"
@@ -39,7 +35,7 @@ matches:
     replace: "https://github.com/gitparth12"
 
   # Email template
-  - trigger: ":em\\((?P<person>.*)\\)"
+  - trigger: ":em\\((?P<person>.*)\\) "
     replace: |
       Hi {{person}},
 
@@ -47,22 +43,6 @@ matches:
 
       Best,
       Parth
-
-  # Passport
-  - trigger: ":passport "
-    replace: "U4965360"
-  # Aadhaar
-  - trigger: ":aadhaar "
-    replace: "633402662825"
-  # SID
-  - trigger: ":sid "
-    replace: "510401900"
-  # Staff ID
-  - trigger: ":usydstaffid "
-    replace: "1192637"
-
-  - trigger: ":utsstaffid "
-    replace: "1192637"
 
   # NOTE: espanso uses YAML to define matches, so pay attention to the indentation!
 

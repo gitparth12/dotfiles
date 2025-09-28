@@ -1,2 +1,3 @@
 .config/tmux/.tmux/plugins
 .DS_Store
+.config/espanso/match/sensitive.yml
