@@ -85,6 +85,8 @@
             "glab"
             "aichat"
             "uv"
+            "codex"
+            "git-filter-repo"
           ];
 
           casks = [
