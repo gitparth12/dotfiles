@@ -2,3 +2,4 @@
 .DS_Store
 .config/espanso/match/sensitive.yml
 scripts/bws
+.config/karabiner
