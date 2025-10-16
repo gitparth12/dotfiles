@@ -133,6 +133,7 @@
             "blender"
             "zotero"
             "rhino-app"
+            "autodesk-fusion"
           ];
           # afaik, dozer deprecated through homebrew, manual install necessary
 
