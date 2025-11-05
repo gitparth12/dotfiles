@@ -94,6 +94,7 @@
             "sdl2_gfx"
             "sdl2_mixer"
             "sdl2_sound"
+            "bear"
           ];
 
           casks = [
