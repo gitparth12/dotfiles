@@ -87,6 +87,13 @@
             "uv"
             "codex"
             "git-filter-repo"
+            "sdl2"
+            "sdl2_image"
+            "sdl2_net"
+            "sdl2_ttf"
+            "sdl2_gfx"
+            "sdl2_mixer"
+            "sdl2_sound"
           ];
 
           casks = [
