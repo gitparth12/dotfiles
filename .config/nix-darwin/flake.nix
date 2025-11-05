@@ -141,6 +141,7 @@
             "zotero"
             "rhino-app"
             "autodesk-fusion"
+            "anydesk"
           ];
           # afaik, dozer deprecated through homebrew, manual install necessary
 
