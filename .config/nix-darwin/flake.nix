@@ -84,7 +84,6 @@
             "openssl"
             "glab"
             "aichat"
-            "uv"
             "codex"
             "git-filter-repo"
             "sdl2"
