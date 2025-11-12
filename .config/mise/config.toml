@@ -4,6 +4,7 @@ python = "3.12"
 node = "latest"
 go = "latest"
 dotnet = "8.0"
+uv = "latest"
 
 [settings]
 idiomatic_version_file_enable_tools = []
