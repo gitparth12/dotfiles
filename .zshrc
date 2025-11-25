@@ -53,6 +53,8 @@ alias ls="eza --color=always --long --git --icons=always --no-time --no-user --n
 alias cat="bat"
 alias tmx="tmux-sessionizer"
 alias gcam="git add . && git commit -m "
+alias rm="echo Use the full path i.e. '/bin/rm', consider using trash"
+
 
 # OTHER SETUPS
 # bitwarden cli
