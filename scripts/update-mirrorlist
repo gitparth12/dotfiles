@@ -1,0 +1,2 @@
+#!/bin/bash
+sudo reflector --save /etc/pacman.d/mirrorlist --protocol https --country Australia --latest 5 --sort age --fastest 5
