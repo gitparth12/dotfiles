@@ -1,6 +1,6 @@
 [tools]
 ruby = "latest"
-python = "3.12"
+python = "3.10"
 node = "latest"
 go = "latest"
 dotnet = "8.0"
