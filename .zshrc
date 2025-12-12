@@ -54,6 +54,7 @@ alias cat="bat"
 alias tmx="tmux-sessionizer"
 alias gcam="git add . && git commit -m "
 alias rm="echo Use the full path i.e. '/bin/rm', consider using trash"
+alias tailscale="/Applications/Tailscale.app/Contents/MacOS/Tailscale"
 
 
 # OTHER SETUPS
