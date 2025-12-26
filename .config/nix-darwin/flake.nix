@@ -142,6 +142,7 @@
             "rhino-app"
             "autodesk-fusion"
             "anydesk"
+            "background-music"
           ];
           # afaik, dozer deprecated through homebrew, manual install necessary
 
