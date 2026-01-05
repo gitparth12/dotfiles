@@ -114,7 +114,7 @@
             "termius"
             "ghostty"
             "appcleaner"
-            "whatsapp@beta"
+            "whatsapp"
             "qflipper"
             "trex"
             "miniforge"
