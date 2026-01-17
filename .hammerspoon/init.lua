@@ -7,11 +7,11 @@ APPS = {
 	{ shortcut = "2", name = "Arc" },
 	{ shortcut = "3", name = "Visual Studio Code" },
 	{ shortcut = "4", name = "Logseq" },
-	{ shortcut = "5", name = "Zotero" },
-	{ shortcut = "6", name = "Mail" },
-	{ shortcut = "7", name = "Slack" },
-	{ shortcut = "8", name = "Spotify" },
-	{ shortcut = "9", name = "java" },
+	{ shortcut = "5", name = "Microsoft Outlook" },
+	{ shortcut = "6", name = "Slack" },
+	{ shortcut = "7", name = "Spotify" },
+	{ shortcut = "8", name = "java" },
+	{ shortcut = "9", name = "Zotero" },
 }
 
 -- Bind application shortcuts
