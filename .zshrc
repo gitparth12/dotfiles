@@ -44,6 +44,7 @@ alias rebuild="darwin-rebuild switch --flake ~/dotfiles/.config/nix-darwin#pro"
 alias ls="eza --color=always --long --git --no-filesize --icons=always --no-time --no-user --no-permissions"
 alias tmx="tmux-sessionizer"
 alias gcam="git add . && git commit -m "
+alias cat="bat"
 
 # OTHER SETUPS
 # bitwarden cli
@@ -80,3 +81,4 @@ ZINIT_HOME="${XDG_DATA_HOME:-${HOME}/.local/share}/zinit/zinit.git"
 source "${ZINIT_HOME}/zinit.zsh"
 
 # >>> conda initialize >>>
+eval "$(/usr/bin/mise activate zsh)"
