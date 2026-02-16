@@ -5,6 +5,7 @@ node = "latest"
 go = "latest"
 dotnet = "8.0"
 uv = "latest"
+java = "21"
 
 [settings]
 idiomatic_version_file_enable_tools = []

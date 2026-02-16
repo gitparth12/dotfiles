@@ -11,6 +11,8 @@ if [ -n "$key" ]; then # use specified SSH key, if set
         ssh -o IdentitiesOnly=yes -i "$key" "$@"
 elif [[ "$remote" == git@github.com:Cirro-Software* ]]; then # use company id
         ssh -o IdentitiesOnly=yes -i ~/.ssh/id_cirro "$@"
+elif [[ "$remote" == git@github.com:gitparthuts* ]]; then # use company id
+        ssh -o IdentitiesOnly=yes -i ~/.ssh/id_uts "$@"
 # elif [[ "$remote" == git@gitlab.com:my-company* ]]; then # use company id
 #         ssh -o IdentitiesOnly=yes -i ~/.ssh/company-id "$@"
 # elif [[ "$remote" =~ git@bitbucket.org:.*other-org.* ]]; then # bitbucket has weird urls

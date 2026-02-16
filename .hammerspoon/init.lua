@@ -10,7 +10,7 @@ APPS = {
 	{ shortcut = "5", name = "Microsoft Outlook" },
 	{ shortcut = "6", name = "Slack" },
 	{ shortcut = "7", name = "Spotify" },
-	{ shortcut = "8", name = "java" },
+	{ shortcut = "8", name = "Microsoft Teams" },
 	{ shortcut = "9", name = "Zotero" },
 }
 

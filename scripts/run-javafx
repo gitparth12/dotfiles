@@ -1,0 +1,30 @@
+#!/bin/bash
+
+set -e
+
+# ---- config ----
+[[ "$DEBUG" == "1" ]] && set -x
+ln -sfn ~/opt/javafx-21 ~/opt/javafx
+JAVAFX_HOME="$HOME/opt/javafx"
+MODULES="${JAVAFX_MODULES:-javafx.controls,javafx.fxml,javafx.swing}"
+# ----------------
+
+APP_JAR="$1"
+
+if [[ -z "$APP_JAR" ]]; then
+  echo "Error: No application JAR provided."
+  echo
+  echo "Usage:"
+  echo "  $0 path/to/app.jar"
+  exit 1
+fi
+
+if [[ ! -f "$APP_JAR" ]]; then
+  echo "Error: File not found: $APP_JAR"
+  exit 1
+fi
+
+exec java \
+  --module-path "$JAVAFX_HOME/lib" \
+  --add-modules "$MODULES" \
+  -jar "$APP_JAR"

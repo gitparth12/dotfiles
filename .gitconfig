@@ -16,3 +16,5 @@
   conflictsyle = zdiff3
 [includeIf "gitdir:~/data/work/cirro/"]
   path = ~/data/work/cirro/.gitconfig
+[includeIf "gitdir:~/data/work/uts/"]
+  path = ~/data/work/uts/.gitconfig
