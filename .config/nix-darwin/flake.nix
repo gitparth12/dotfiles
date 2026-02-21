@@ -95,6 +95,7 @@
             "sdl2_sound"
             "bear"
             "ffmpeg"
+            "timer"
           ];
 
           casks = [
