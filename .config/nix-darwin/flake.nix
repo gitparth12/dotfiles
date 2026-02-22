@@ -158,6 +158,7 @@
             "Xnip" = 1221250572;
             "Outlook" = 985367838;
             "Tailscale" = 1475387142;
+            "PDFGear" = 6469021132;
           };
           onActivation.cleanup = "zap";
           onActivation.autoUpdate = true;
