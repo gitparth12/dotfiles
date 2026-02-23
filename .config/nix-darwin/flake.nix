@@ -96,6 +96,7 @@
             "bear"
             "ffmpeg"
             "countdown"
+            "nmap"
           ];
 
           casks = [
