@@ -1,0 +1,69 @@
+# espanso match file
+
+# For a complete introduction, visit the official docs at: https://espanso.org/docs/
+
+# You can use this file to define the base matches (aka snippets)
+# that will be available in every application when using espanso.
+
+# Matches are substitution rules: when you type the "trigger" string
+# it gets replaced by the "replace" string.
+matches:
+  # Emails
+  - trigger: ":em0 "
+    replace: "parthbhargava0@gmail.com"
+  - trigger: ":emreach "
+    replace: "reach.parthbhargava@gmail.com"
+  - trigger: ":em1209 "
+    replace: "parthbhargava1209@gmail.com"
+  - trigger: ":em12 "
+    replace: "parthbhargava12@gmail.com"
+  - trigger: ":emstu "
+    replace: "pbha6036@uni.sydney.edu"
+  - trigger: ":emusyd "
+    replace: "parth.bhargava@sydney.edu.au"
+  - trigger: ":emuts "
+    replace: "parth.bhargava@uts.edu.au"
+  - trigger: ":emeasy "
+    replace: "connectwitheasy@gmail.com"
+
+  # URLs
+  - trigger: ":portfolio "
+    replace: "https://parthbhargava.com/"
+  - trigger: ":linkedin "
+    replace: "https://linkedin.com/in/parthbhargava"
+  - trigger: ":github "
+    replace: "https://github.com/gitparth12"
+
+  # Email template
+  - trigger: ":em\\((?P<person>.*)\\) "
+    replace: |
+      Hi {{person}},
+
+      $|$
+
+      Best,
+      Parth
+
+  # NOTE: espanso uses YAML to define matches, so pay attention to the indentation!
+
+  # But matches can also be dynamic:
+
+  # Print the current date
+  - trigger: ":date "
+    replace: "{{mydate}}"
+    vars:
+      - name: mydate
+        type: date
+        params:
+          format: "%d/%m/%Y"
+
+  # Print the output of a shell command
+  - trigger: ":shell"
+    replace: "{{output}}"
+    vars:
+      - name: output
+        type: shell
+        params:
+          cmd: "echo 'Hello from your shell'"
+
+  # And much more! For more information, visit the docs: https://espanso.org/docs/
