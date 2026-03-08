@@ -45,6 +45,7 @@ alias ls="eza --color=always --long --git --no-filesize --icons=always --no-time
 alias tmx="tmux-sessionizer"
 alias gcam="git add . && git commit -m "
 alias cat="bat"
+alias open="xdg-open"
 
 # OTHER SETUPS
 # bitwarden cli
