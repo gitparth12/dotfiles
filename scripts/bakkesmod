@@ -1,0 +1,2 @@
+#!/bin/bash
+WINEFSYNC=1 WINEPREFIX=/home/parth/Games/Heroic/Prefixes/default/Rocket\ League/pfx /home/parth/.config/heroic/tools/proton/GE-Proton-latest/files/bin/wine c:/Program\ Files/BakkesMod/BakkesMod.exe
