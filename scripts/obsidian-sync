@@ -1,0 +1,22 @@
+#!/bin/bash
+
+sleep 2
+
+VAULT=~/data/obsidian-notes
+
+cd "$VAULT" || exit
+
+# Pull latest changes
+git pull --quiet
+
+# Add any new/changed files
+git add .
+
+# Commit only if there are changes
+if ! git diff --cached --quiet; then
+    git commit -m "vault sync: $(date '+%Y-%m-%d %H:%M:%S')"
+    git push --quiet
+    notify-send "Obsidian Sync" "Synced successfully"
+else
+    notify-send "Obsidian Sync" "No changes to sync"
+fi

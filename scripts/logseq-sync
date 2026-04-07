@@ -1,12 +1,23 @@
 #!/bin/bash
 
-# wait for network setup
-sleep 5
+sleep 2
 
-cd ~/data/logseq-notes/ || exit
+VAULT=~/data/logseq-notes
 
-if git pull --quiet; then
-    notify-send "Logseq Sync" "Notes synced successfully"
+cd "$VAULT" || exit
+
+# Pull latest changes
+git pull --quiet
+
+# Add any new/changed files
+git add .
+
+# Commit only if there are changes
+if ! git diff --cached --quiet; then
+    git commit -m "vault sync: $(date '+%Y-%m-%d %H:%M:%S')"
+    git push --quiet
+    notify-send "Logseq Sync" "Synced successfully"
 else
-    notify-send "Logseq Sync" "Sync failed"
+    notify-send "Logseq Sync" "No changes to sync"
 fi
+
