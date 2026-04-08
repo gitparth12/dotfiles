@@ -145,6 +145,7 @@
             "rhino-app"
             "autodesk-fusion"
             "anydesk"
+            "obsidian"
           ];
           # afaik, dozer deprecated through homebrew, manual install necessary
 
