@@ -9,7 +9,7 @@ APPS = {
 	{ shortcut = "4", name = "Logseq" },
 	{ shortcut = "5", name = "Microsoft Outlook" },
 	{ shortcut = "6", name = "Slack" },
-	{ shortcut = "7", name = "Microsoft Teams" },
+	{ shortcut = "7", name = "Obsidian" },
 	{ shortcut = "8", name = "Spotify" },
 	{ shortcut = "9", name = "Zotero" },
 }
