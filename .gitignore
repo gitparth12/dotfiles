@@ -3,3 +3,4 @@
 .DS_Store
 .ssh/known_hosts*
 .ssh/id*
+.config/espanso/match/sensitive.yml
