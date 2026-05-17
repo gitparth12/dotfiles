@@ -146,6 +146,9 @@
             "autodesk-fusion"
             "anydesk"
             "obsidian"
+            "dockdoor"
+            "xykong/tap/flux-markdown"
+            "antinote"
           ];
           # afaik, dozer deprecated through homebrew, manual install necessary
 
@@ -162,9 +165,16 @@
             "Tailscale" = 1475387142;
             "PDFGear" = 6469021132;
           };
-          onActivation.cleanup = "zap";
-          onActivation.autoUpdate = true;
-          onActivation.upgrade = true;
+
+          onActivation = {
+            cleanup = "zap";
+            autoUpdate = false;
+            upgrade = false;
+          };
+
+          global = {
+            autoUpdate = false;
+          };
         };
         # https://apps.apple.com/au/app/tot/id1491071483?mt=12
         # https://apps.apple.com/au/app/snippetslab/id1006087419?mt=12
@@ -179,7 +189,7 @@
           env = pkgs.buildEnv {
             name = "system-applications";
             paths = config.environment.systemPackages;
-            pathsToLink = "/Applications";
+            pathsToLink = [ "/Applications" ];          
           };
         in
           pkgs.lib.mkForce ''
@@ -200,8 +210,10 @@
         };
 
         # Necessary for using flakes on this system.
-        nix.settings.experimental-features = "nix-command flakes";
-
+        nix.settings.experimental-features = [
+          "nix-command"
+          "flakes"
+        ];
         # Enable alternative shell support in nix-darwin.
         # programs.fish.enable = true;
         programs.zsh.enable = true;
