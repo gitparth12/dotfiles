@@ -1,0 +1,8 @@
+#!/bin/bash
+
+if [[ "$1" == "--help" ]]; then
+    echo "Usage: ghostty-terminfo user@host"
+    exit 0
+fi
+
+infocmp xterm-ghostty | ssh "$1" 'tic -x -'
