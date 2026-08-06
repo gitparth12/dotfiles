@@ -5,7 +5,7 @@ background = #000000
 background-opacity = 0.75
 background-blur-radius = 20
 
-background-image = "~/.config/ghostty/background/twilight.png"
+background-image = "~/.config/ghostty/background/image0.jpg"
 background-image-opacity = 1.0
 background-image-fit = stretch
 

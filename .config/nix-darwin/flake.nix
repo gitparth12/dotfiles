@@ -97,13 +97,20 @@
             "ffmpeg"
             "countdown"
             "nmap"
+            "tree-sitter-cli"
+            "hg"
+            "wget"
+            "composer"
+            "autoconf" # php
+            "bison" # php
+            "re2c" # php
           ];
 
           casks = [
             "iina"
             "hammerspoon"
             "karabiner-elements"
-            "docker"
+            "docker-desktop"
             "notion"
             "clop"
             "minecraft"
@@ -149,6 +156,10 @@
             "dockdoor"
             "xykong/tap/flux-markdown"
             "antinote"
+            "claude"
+            "claude-code"
+            "logitech-g-hub"
+            "bambu-studio"
           ];
           # afaik, dozer deprecated through homebrew, manual install necessary
 
