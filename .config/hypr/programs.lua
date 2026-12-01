@@ -2,6 +2,6 @@ return {
 	terminal = "ghostty",
 	fileManager = "dolphin",
 	menu = "rofi -show drun",
-	browser = "zen-browser",
+	browser = "ardia",
 	email = "betterbird",
 }
